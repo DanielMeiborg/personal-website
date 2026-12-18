@@ -9,10 +9,9 @@
     "postinstall": "nuxt prepare"
   },
   "devDependencies": {
-    "@nuxt/devtools": "latest",
+    "@nuxt/devtools": "^4.3.0",
     "@nuxtjs/tailwindcss": "^6.8.0",
     "@tailwindcss/typography": "^0.5.9",
-    "@vue-macros/reactivity-transform": "^0.3.23",
     "nuxt": "^3.7.0",
     "nuxt-icon": "^0.5.0"
   },

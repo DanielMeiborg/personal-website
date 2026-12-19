@@ -1,6 +1,7 @@
 {
   "name": "nuxt-app",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -10,18 +11,17 @@
   },
   "devDependencies": {
     "@nuxt/devtools": "^4.3.0",
-    "@nuxtjs/tailwindcss": "^6.8.0",
-    "@tailwindcss/typography": "^0.5.9",
-    "nuxt": "^3.7.0",
-    "nuxt-icon": "^0.5.0"
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.5",
+    "daisyui": "^5.8.3",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5"
   },
   "dependencies": {
-    "@nuxt/image": "^1.0.0-rc.1",
-    "@vercel/analytics": "^1.0.2",
-    "daisyui": "^3.7.3"
+    "@nuxt/image": "^2.2.1",
+    "@vercel/analytics": "^1.0.2"
   },
   "resolutions": {
-    "tar": "^8.0.2",
-    "sharp": "^0.35.5"
+    "tar": "^8.0.2"
   }
 }

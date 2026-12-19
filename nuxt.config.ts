@@ -1,6 +1,13 @@
+import tailwindcss from "@tailwindcss/vite"
+
 export default defineNuxtConfig({
+  compatibilityDate: "2026-12-19",
   devtools: { enabled: true },
-  modules: ["@nuxtjs/tailwindcss", "nuxt-icon", "@nuxt/image"],
+  modules: ["@nuxt/image"],
+  css: ["~/assets/css/main.css"],
+  vite: {
+    plugins: [tailwindcss()],
+  },
   typescript: {
     strict: true,
   },
